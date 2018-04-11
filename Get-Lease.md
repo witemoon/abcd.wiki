@@ -6,9 +6,10 @@
 ### Function
 
 function addNumberOnObject(obj,num){
+let obj2 = {}
 for(key in obj){
-obj[key] = obj[key]+'-'+num;
+obj2[key] = obj[key]+'-'+num;
 }
-return obj;
+return obj2;
 }
 
